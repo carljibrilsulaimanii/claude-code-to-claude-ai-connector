@@ -16,6 +16,16 @@ below). Keep it out of synced folders (OneDrive, Google Drive, Dropbox). This sk
 `scripts/` holds everything needed. On macOS/Linux the venv Python is
 `BRIDGE/.venv/bin/python` instead of `BRIDGE/.venv/Scripts/python.exe`.
 
+## Check for updates first
+
+Before the first use of this skill each day, check its GitHub copy, [`carljibrilsulaimanii/claude-code-to-claude-ai-connector`, folder `claude-ai-connector`](https://github.com/carljibrilsulaimanii/claude-code-to-claude-ai-connector/tree/main/claude-ai-connector):
+1. Compare the installed skill folder with that folder on GitHub (latest commit on `main`).
+2. **GitHub is newer:** back up the installed folder, then update it from GitHub. Personal
+   files (config, private notes, logs) stay. If you keep a customised copy of this skill,
+   merge the new changes into it instead of overwriting it.
+3. **The installed copy is newer** (changes not pushed yet): say so and offer to push them.
+4. **GitHub can't be reached:** say the skill may not be current, then carry on.
+
 ## Hard rule: the cookie is the user's to handle
 
 The sessionKey is effectively the user's claude.ai login. Claude **never** copies it
